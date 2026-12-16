@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lgarson · Votre serveur digital sur WhatsApp</title>
+<meta name="claude:search" content="Landing page in French for Lgarson, a WhatsApp ordering assistant for Moroccan snacks and restaurants. Visitors try a live two-phone demo in Darija or French, ordering from a menu list and accepting the order as the owner. Sections cover the problem, how it works, features, before and after, a pilot offer and FAQ, styled like a modern SaaS product site in white, black and tomato red.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#111010);--soft:light-dark(#f6f3f0,#1b1918);--ink:light-dark(#141211,#f4f1ee);--mute:light-dark(#6b625c,#a59c95);--line:light-dark(#e7e1db,#2e2a28);--red:#d8412f;--sun:#f2b134;--wall:light-dark(#efe7de,#0f1614);--in:light-dark(#fff,#1f2c2a);--out:light-dark(#d9fdd3,#1d5045);--bar:light-dark(#f6f3ef,#1d2523);--link:light-dark(#0b7a6b,#4fd1b8)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Plus Jakarta Sans",Inter,sans-serif;line-height:1.08;margin:0;letter-spacing:-.02em}
+a{color:inherit}button{font:inherit;cursor:pointer;color:inherit}
+:focus-visible{outline:3px solid var(--sun);outline-offset:2px}
+.wrap{max-width:1180px;margin:auto;padding:0 20px}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;border-radius:12px;font-weight:600;text-decoration:none;border:2px solid currentColor}
+.btn.fill{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+nav.top{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+nav.top .wrap{display:flex;align-items:center;gap:24px;height:64px}
+.logo{display:flex;align-items:center;gap:8px;font:800 22px "Plus Jakarta Sans",sans-serif;text-decoration:none}
+.logo svg{width:34px;height:20px}
+.links{display:flex;gap:22px;margin-left:auto;font-size:15px}
+.links a{text-decoration:none;color:var(--mute)}.links a:hover{color:var(--ink)}
+nav.top .btn{min-height:40px;padding:0 16px;font-size:15px}
+@media(max-width:760px){.links{display:none}nav.top .btn{margin-left:auto}}
+</style>
+<nav class="top"><div class="wrap">
+<a class="logo" href="#"><svg viewBox="0 0 34 20" aria-hidden="true"><path d="M0 2 L14 10 L0 18Z M34 2 L20 10 L34 18Z" fill="#d8412f"/><rect x="13" y="6" width="8" height="8" rx="2" fill="currentColor"/></svg>Lgarson</a>
+<div class="links"><a href="#demo">Démo</a><a href="#fonctionnement">Fonctionnement</a><a href="#avantages">Avantages</a><a href="#offre">Offre</a><a href="#faq">FAQ</a></div>
+<a class="btn fill" href="#offre">Essai gratuit</a>
+</div></nav>
+
+<style>
+.hero{background:var(--red);color:#fff;padding:56px 0 150px;position:relative;overflow:hidden}
+.hero::after{content:"";position:absolute;right:-120px;top:-120px;width:420px;height:420px;border-radius:50%;background:var(--sun);opacity:.9}
+.hero .wrap{position:relative;z-index:1}
+.hero h1{font-size:clamp(38px,6.4vw,72px);max-width:820px}
+.hero p{font-size:clamp(17px,2vw,20px);max-width:600px;margin:18px 0 28px;opacity:.95}
+.cta{display:flex;gap:12px;flex-wrap:wrap}
+.hero .btn.fill{background:#fff;color:#141211;border-color:#fff}
+.hero .btn:not(.fill){color:#fff}
+.proof{display:flex;gap:22px;flex-wrap:wrap;margin-top:28px;font-size:15px;font-weight:500}
+.proof span::before{content:"✓ ";font-weight:700}
+</style>
+<header class="hero"><div class="wrap">
+<h1>Votre serveur digital sur WhatsApp.</h1>
+<p>Lgarson répond à vos clients en quelques secondes, prend leurs commandes et vous les envoie prêtes. 24h/24, même en plein rush.</p>
+<div class="cta"><a class="btn fill" href="#demo">Essayer la démo</a><a class="btn" href="#offre">1 mois offert</a></div>
+<div class="proof"><span>Aucune application à installer</span><span>Darija & français</span><span>Votre téléphone suffit</span></div>
+</div></header>
+
+<style>
+.demo{margin-top:-110px;position:relative;z-index:2}
+.dbar{display:flex;justify-content:center;gap:10px;flex-wrap:wrap;margin-bottom:16px}
+.seg{display:inline-flex;background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:4px;box-shadow:0 8px 24px rgba(0,0,0,.12)}
+.seg button{min-height:40px;padding:0 16px;border:0;border-radius:9px;background:none;font-weight:600;font-size:15px}
+.seg button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.stage{display:flex;gap:32px;justify-content:center;flex-wrap:wrap;align-items:flex-start}
+.side{display:flex;flex-direction:column;align-items:center;gap:10px}
+.side>b{font:700 15px "Plus Jakarta Sans",sans-serif;background:var(--ink);color:var(--bg);padding:4px 14px;border-radius:99px}
+.phone{position:relative;width:370px;max-width:100%;height:700px;background:var(--wall);border-radius:34px;border:9px solid #141211;display:flex;flex-direction:column;overflow:hidden;box-shadow:0 30px 60px rgba(40,10,0,.28)}
+.ptop{display:flex;align-items:center;gap:10px;padding:10px 12px;background:var(--bar);border-bottom:1px solid var(--line)}
+.av{width:40px;height:40px;border-radius:50%;background:var(--red);color:#fff;display:grid;place-items:center;font-weight:800;flex:none;font-size:14px}
+.ptop b{display:block;line-height:1.2;font-size:16px}.ptop span{font-size:13px;color:var(--mute)}
+.body{flex:1;overflow-y:auto;padding:12px 10px;display:flex;flex-direction:column;gap:6px;background-image:radial-gradient(var(--line) 1px,transparent 1px);background-size:18px 18px}
+.day{align-self:center;font-size:13px;color:var(--mute);background:var(--in);padding:3px 10px;border-radius:8px;text-align:center;max-width:90%}
+.row{display:flex;animation:pop .2s ease-out}.row.me{justify-content:flex-end}
+.msg{max-width:84%;background:var(--in);border-radius:10px;padding:7px 10px 3px;box-shadow:0 1px 1px rgba(0,0,0,.08)}
+.me .msg{background:var(--out)}
+.msg p{margin:0;white-space:pre-line;font-size:15px;line-height:1.45}
+.meta{display:block;text-align:right;font-size:13px;color:var(--mute)}
+.btns{margin:6px -10px -3px;border-top:1px solid var(--line)}
+.btns button,.lbtn{display:block;width:100%;min-height:44px;background:none;border:0;border-bottom:1px solid var(--line);color:var(--link);font-weight:500;font-size:15px}
+.btns button:last-child{border-bottom:0}
+.btns button:disabled,.lbtn:disabled{color:var(--mute);cursor:default}
+.lbtn{margin:6px -10px -3px;width:calc(100% + 20px);border-top:1px solid var(--line);border-bottom:0}
+.typing{display:flex;gap:4px;padding:12px 14px}
+.typing i{width:7px;height:7px;border-radius:50%;background:var(--mute);animation:blink 1s infinite}
+.typing i:nth-child(2){animation-delay:.15s}.typing i:nth-child(3){animation-delay:.3s}
+@keyframes blink{50%{opacity:.25}}@keyframes pop{from{transform:translateY(6px);opacity:0}}
+.loc{width:220px;height:110px;border-radius:8px;margin-bottom:4px;background:linear-gradient(90deg,transparent 46%,#f7d488 46% 54%,transparent 54%),linear-gradient(0deg,transparent 40%,#fff 40% 47%,transparent 47%),#cfe6c4;position:relative}
+.loc::after{content:"";position:absolute;left:50%;top:38%;width:18px;height:18px;background:var(--red);border-radius:50% 50% 50% 0;transform:translate(-50%,-50%) rotate(-45deg)}
+.foot{background:var(--bar);border-top:1px solid var(--line);padding:8px}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:8px}.chips:empty{display:none}
+.chip{min-height:42px;padding:0 16px;border-radius:21px;border:2px solid var(--red);background:var(--in);font-size:15px;font-weight:500;animation:pulse 1.6s infinite}
+@keyframes pulse{50%{box-shadow:0 0 0 6px rgba(216,65,47,.18)}}
+.input{display:flex;gap:8px;align-items:center}
+.input span{flex:1;background:var(--in);border-radius:22px;padding:10px 14px;color:var(--mute);font-size:15px}
+.input i{width:42px;height:42px;border-radius:50%;background:var(--link);flex:none;display:grid;place-items:center;color:#fff;font-style:normal}
+.sheet{position:absolute;inset:0;background:rgba(0,0,0,.4);display:none;align-items:flex-end;z-index:3}
+.sheet.on{display:flex}
+.panel{background:var(--in);width:100%;border-radius:18px 18px 0 0;max-height:85%;overflow-y:auto;padding:8px 0 12px;animation:up .2s ease-out}
+@keyframes up{from{transform:translateY(40px)}}
+.ph{display:flex;align-items:center;padding:4px 10px;font-weight:700}
+.ph button{background:none;border:0;font-size:24px;width:44px;height:44px}
+.panel h4{margin:10px 16px 2px;font-size:13px;color:var(--link)}
+.opt{display:flex;align-items:center;width:100%;min-height:52px;background:none;border:0;border-bottom:1px solid var(--line);padding:6px 16px;text-align:left;gap:10px}
+.opt span{flex:1}.opt small{display:block;color:var(--mute);font-size:13px}
+.opt em{width:20px;height:20px;border-radius:50%;border:2px solid var(--mute);flex:none}
+.tabs{display:none}
+.board{width:232px;background:#1f2a22;color:#f4efe6;border-radius:8px;padding:12px 14px;margin-bottom:4px;font:500 13px/1.5 "Plus Jakarta Sans",sans-serif;border:4px solid #8a5a2b}
+.board h5{margin:0 0 6px;text-align:center;font-size:15px;color:#f2b134}
+.board div{display:flex;justify-content:space-between;gap:8px;border-bottom:1px dotted #55645a;padding:2px 0}
+.note{text-align:center;font-size:13px;color:var(--mute);margin-top:14px}
+@media(max-width:820px){.tabs{display:inline-flex}.stage{gap:0}.side>b{display:none}.phone{width:100%;height:78dvh;min-height:560px}.side{width:100%}body[data-v=client] #sO,body[data-v=owner] #sC{display:none}.badge{background:var(--sun);color:#141211;font-size:12px;border-radius:99px;padding:0 6px;margin-left:6px;display:none}}
+</style>
+<section class="demo wrap" id="demo">
+<div class="dbar">
+<div class="seg" role="group" aria-label="Langue du bot"><button id="lDr" aria-pressed="true">Darija</button><button id="lFr" aria-pressed="false">Français</button></div>
+<div class="seg tabs" role="group" aria-label="Écran"><button id="tC" aria-pressed="true">Client</button><button id="tO" aria-pressed="false">Restaurant<span class="badge" id="badge">1</span></button></div>
+</div>
+<div class="stage">
+<div class="side" id="sC"><b>Le client</b>
+<div class="phone">
+<div class="ptop"><div class="av">SA</div><div><b>Snack Atlas</b><span>Compte professionnel</span></div></div>
+<div class="body" id="cB"></div>
+<div class="foot"><div class="chips" id="cK"></div><div class="input"><span>Message</span><i>➤</i></div></div>
+<div class="sheet" id="sheetC"><div class="panel" id="panelC"></div></div>
+</div></div>
+<div class="side" id="sO"><b>Le restaurant</b>
+<div class="phone">
+<div class="ptop"><div class="av" style="background:#141211"><svg viewBox="0 0 34 20" width="24" aria-hidden="true"><path d="M0 2 L14 10 L0 18Z M34 2 L20 10 L34 18Z" fill="#d8412f"/><rect x="13" y="6" width="8" height="8" rx="2" fill="#fff"/></svg></div><div><b>Lgarson</b><span>Assistant de Snack Atlas</span></div></div>
+<div class="body" id="oB"></div>
+<div class="foot"><div class="chips" id="oK"></div><div class="input"><span>Message</span><i>➤</i></div></div>
+<div class="sheet" id="sheetO"><div class="panel" id="panelO"></div></div>
+</div></div>
+</div>
+<p class="note">Simulation de l'expérience WhatsApp · restaurant, menu et prix fictifs</p>
+</section>
+
+<style>
+section.blk{padding:96px 0}
+.kick{color:var(--red);font-weight:600;margin-bottom:10px}
+section.blk h2{font-size:clamp(30px,4.4vw,48px);max-width:760px}
+.lead{font-size:18px;color:var(--mute);max-width:640px;margin:14px 0 0}
+.pain{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:16px;margin-top:40px}
+.pain div{border:1px solid var(--line);border-radius:20px;padding:24px;background:var(--soft)}
+.pain h3{font-size:21px;margin-bottom:8px}
+.pain p{margin:0;color:var(--mute)}
+.pain svg{width:44px;height:44px;margin-bottom:14px}
+</style>
+<section class="blk"><div class="wrap">
+<div class="kick">Le problème</div>
+<h2>Chaque appel manqué est une commande perdue.</h2>
+<p class="lead">Pendant le service, personne n'a le temps de répondre. Le client, lui, n'attend pas : il commande ailleurs, et vous ne le saurez jamais.</p>
+<div class="pain">
+<div><svg viewBox="0 0 44 44" aria-hidden="true"><rect x="12" y="4" width="20" height="36" rx="4" fill="none" stroke="#d8412f" stroke-width="3"/><path d="M36 10 q5 6 0 12 M40 6 q8 10 0 20" fill="none" stroke="#f2b134" stroke-width="3"/></svg><h3>Le téléphone sonne en plein rush</h3><p>Vous choisissez entre servir la salle et décrocher. Dans les deux cas, quelqu'un attend.</p></div>
+<div><svg viewBox="0 0 44 44" aria-hidden="true"><path d="M6 8 h32 v22 h-20 l-8 8 v-8 h-4z" fill="none" stroke="#d8412f" stroke-width="3"/><circle cx="34" cy="10" r="7" fill="#f2b134"/></svg><h3>Des messages sans réponse</h3><p>Une question simple sur WhatsApp reste en attente pendant des heures. Le client a déjà mangé ailleurs.</p></div>
+<div><svg viewBox="0 0 44 44" aria-hidden="true"><rect x="8" y="4" width="28" height="36" rx="3" fill="none" stroke="#d8412f" stroke-width="3"/><path d="M14 14 h16 M14 21 h16 M14 28 h9" stroke="#f2b134" stroke-width="3"/></svg><h3>Des commandes notées à la main</h3><p>Une adresse mal entendue, un plat oublié : chaque erreur coûte un client et une livraison.</p></div>
+</div>
+</div></section>
+
+<style>
+.dark{background:#141211;color:#f4f1ee}
+.dark .lead{color:#b3aaa3}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:0;margin-top:48px;counter-reset:s}
+.steps div{padding:0 28px 0 0;position:relative}
+.steps div::before{counter-increment:s;content:counter(s);display:grid;place-items:center;width:52px;height:52px;border-radius:50%;background:var(--red);color:#fff;font:800 22px "Plus Jakarta Sans",sans-serif;margin-bottom:18px}
+.steps div:not(:last-child)::after{content:"";position:absolute;top:26px;left:64px;right:16px;border-top:2px dashed #4a4340}
+.steps h3{font-size:22px;margin-bottom:8px}
+.steps p{margin:0 0 28px;color:#b3aaa3}
+</style>
+<section class="blk dark" id="fonctionnement"><div class="wrap">
+<div class="kick">Fonctionnement</div>
+<h2>Trois étapes. Zéro appel à gérer.</h2>
+<div class="steps">
+<div><h3>Le client écrit</h3><p>Sur le numéro WhatsApp du restaurant, à n'importe quelle heure, comme il le fait déjà.</p></div>
+<div><h3>Lgarson s'en occupe</h3><p>Il répond en quelques secondes, montre le menu, prend les quantités, la position et l'heure.</p></div>
+<div><h3>Vous validez</h3><p>La commande arrive prête sur votre WhatsApp. Un clic sur « Accepter », et le client est prévenu.</p></div>
+</div>
+</div></section>
+
+<style>
+.feat{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:1px;background:var(--line);border:1px solid var(--line);border-radius:22px;overflow:hidden;margin-top:44px}
+.feat div{background:var(--bg);padding:28px}
+.feat h3{font-size:20px;margin-bottom:6px}
+.feat p{margin:0;color:var(--mute)}
+.feat i{display:inline-block;width:12px;height:12px;border-radius:3px;background:var(--red);margin-right:10px;transform:rotate(45deg)}
+</style>
+<section class="blk" id="avantages"><div class="wrap">
+<div class="kick">Avantages</div>
+<h2>Tout ce qu'un bon serveur fait. Sans pause.</h2>
+<div class="feat">
+<div><h3><i></i>Réponse instantanée</h3><p>Chaque message reçoit une réponse en quelques secondes, du déjeuner jusqu'à la fermeture.</p></div>
+<div><h3><i></i>Le menu dans WhatsApp</h3><p>Vos clients choisissent garniture, taille et sauce en quelques touches, et ajoutent leurs remarques : sans fromage, sans légumes…</p></div>
+<div><h3><i></i>Livraison ou à emporter</h3><p>Position GPS, heure souhaitée et frais de livraison sont demandés automatiquement.</p></div>
+<div><h3><i></i>Validation en un clic</h3><p>Accepter ou refuser depuis votre téléphone. Le client reçoit la réponse tout de suite.</p></div>
+<div><h3><i></i>Darija et français</h3><p>Lgarson parle comme vos clients, pour une conversation naturelle et rassurante.</p></div>
+<div><h3><i></i>Stock en direct</h3><p>Plus de viande hachée ? Écrivez « stop viande hachée » sur WhatsApp : le produit disparaît du menu de vos clients.</p></div>
+</div>
+</div></section>
+
+<style>
+.vs{width:100%;border-collapse:collapse;margin-top:40px;font-size:16px}
+.vs th,.vs td{padding:16px;text-align:left;border-bottom:1px solid var(--line);vertical-align:top}
+.vs th{font:700 15px "Plus Jakarta Sans",sans-serif}
+.vs td:first-child{font-weight:600;width:28%}
+.vs td:nth-child(2){color:var(--mute)}
+.vs td:nth-child(3){font-weight:500}
+.vs th:nth-child(3){color:var(--red)}
+.vs td:nth-child(3)::before{content:"✓ ";color:var(--red);font-weight:700}
+@media(max-width:600px){.vs{font-size:15px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;width:auto!important}.stack td::before{float:inline-start;width:7.5em;margin-inline-start:-8em;color:var(--mute);font-weight:500}.stack td[data-l]::before{content:attr(data-l)}.stack td:nth-child(3)::before{content:attr(data-l)}}
+</style>
+<section class="blk" style="background:var(--soft)"><div class="wrap">
+<div class="kick">Avant / après</div>
+<h2>Le même restaurant, un service différent.</h2>
+<table class="vs stack">
+<thead><tr><th>Situation</th><th>Sans Lgarson</th><th>Avec Lgarson</th></tr></thead>
+<tbody>
+<tr><td>Message à 21h, en plein rush</td><td>Réponse des heures plus tard, ou jamais</td><td>Réponse en quelques secondes</td></tr>
+<tr><td>Prise de commande</td><td>Au téléphone, notée à la main</td><td>Récapitulatif écrit, sans erreur</td></tr>
+<tr><td>Remarques du client</td><td>Oubliées entre le téléphone et la cuisine</td><td>Écrites sur la commande, en clair</td></tr>
+<tr><td>Adresse de livraison</td><td>Épelée au téléphone, souvent floue</td><td>Position GPS envoyée par le client</td></tr>
+<tr><td>Produit épuisé</td><td>Le client commande, puis on le rappelle pour changer</td><td>Retiré du menu en un message</td></tr>
+<tr><td>Suivi du client</td><td>Il rappelle pour savoir où en est sa commande</td><td>Confirmation automatique sur WhatsApp</td></tr>
+</tbody></table>
+</div></section>
+
+<style>
+.offer{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:24px;align-items:center}
+.card{background:#141211;color:#f4f1ee;border-radius:26px;padding:36px;position:relative;overflow:hidden}
+.card::after{content:"";position:absolute;right:-60px;bottom:-60px;width:200px;height:200px;border-radius:50%;background:var(--red)}
+.card>*{position:relative;z-index:1}
+.tag{display:inline-block;background:var(--sun);color:#141211;font-weight:700;font-size:13px;padding:4px 12px;border-radius:99px}
+.card h3{font-size:clamp(34px,4vw,46px);margin:16px 0 6px}
+.card ul{list-style:none;padding:0;margin:20px 0 26px}
+.card li{padding:6px 0}.card li::before{content:"✓  ";color:var(--sun);font-weight:700}
+.card .btn{background:#fff;color:#141211;border-color:#fff}
+</style>
+<section class="blk" id="offre"><div class="wrap offer">
+<div>
+<div class="kick">Offre de lancement</div>
+<h2>Essayez Lgarson pendant un mois, sans payer.</h2>
+<p class="lead">Nous cherchons nos premiers restaurants partenaires. Vous testez en conditions réelles, nous adaptons l'outil à votre service.</p>
+</div>
+<div class="card">
+<span class="tag">Restaurants pilotes</span>
+<h3>1 mois offert</h3>
+<div style="opacity:.8">Puis abonnement mensuel, adapté à votre restaurant</div>
+<ul><li>Configuration de votre menu incluse</li><li>Mise en place sur votre WhatsApp</li><li>Sans engagement, arrêt à tout moment</li><li>Accompagnement pendant le premier mois</li></ul>
+<a class="btn" href="mailto:lgarson.services@gmail.com?subject=Essai%20Lgarson">Demander mon essai</a>
+</div>
+</div></section>
+
+<style>
+.faq{max-width:820px}
+details{border-bottom:1px solid var(--line)}
+summary{list-style:none;cursor:pointer;padding:22px 40px 22px 0;font:700 19px "Plus Jakarta Sans",sans-serif;position:relative}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";position:absolute;right:4px;top:16px;font-size:28px;color:var(--red);transition:transform .2s}
+details[open] summary::after{transform:rotate(45deg)}
+details p{margin:0 0 22px;color:var(--mute);max-width:680px}
+</style>
+<section class="blk" id="faq" style="padding-top:40px"><div class="wrap faq">
+<div class="kick">Questions fréquentes</div>
+<h2>Vous vous demandez…</h2>
+<div style="margin-top:28px">
+<details><summary>Mes clients doivent-ils installer une application ?</summary><p>Non. Ils écrivent sur WhatsApp, exactement comme aujourd'hui. Lgarson leur répond dans la même conversation.</p></details>
+<details><summary>Qui s'occupe de mettre mon menu ?</summary><p>Nous. Envoyez-nous une photo de votre carte avec vos prix, et nous configurons tout pour vous.</p></details>
+<details><summary>Puis-je changer un prix ou retirer un plat ?</summary><p>Oui, à tout moment. Un message suffit, et la modification est faite.</p></details>
+<details><summary>Que se passe-t-il si un produit est épuisé ?</summary><p>Vous écrivez « stop » suivi du produit à Lgarson, ou vous le désactivez depuis la liste « stock ». Il disparaît immédiatement du menu. « start » le remet en ligne.</p></details>
+<details><summary>Et si un client pose une question inhabituelle ?</summary><p>Vous recevez la conversation et répondez vous-même, quand vous êtes disponible.</p></details>
+<details><summary>Combien ça coûte après l'essai ?</summary><p>Un abonnement mensuel simple, adapté à la taille de votre restaurant. Vous ne payez rien pendant le mois d'essai.</p></details>
+</div>
+</div></section>
+
+<style>
+.final{background:var(--red);color:#fff;text-align:center;padding:96px 0}
+.final h2{font-size:clamp(32px,5vw,56px);max-width:760px;margin:auto}
+.final p{font-size:18px;margin:16px auto 30px;max-width:560px}
+.final .btn{background:#fff;color:#141211;border-color:#fff}
+.final small{display:block;margin-top:16px;font-size:15px;opacity:.9}
+footer{padding:28px 0;font-size:14px;color:var(--mute)}
+footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;align-items:center}
+</style>
+<section class="final" id="contact"><div class="wrap">
+<h2>Prêt à ne plus rater une seule commande ?</h2>
+<p>Écrivez-nous. On vous montre Lgarson avec votre propre menu.</p>
+<a class="btn" href="mailto:lgarson.services@gmail.com">Nous écrire</a>
+<small>Email : lgarson.services@gmail.com</small>
+</div></section>
+<footer><div class="wrap"><a class="logo" href="#" style="font-size:18px"><svg viewBox="0 0 34 20" aria-hidden="true"><path d="M0 2 L14 10 L0 18Z M34 2 L20 10 L34 18Z" fill="#d8412f"/><rect x="13" y="6" width="8" height="8" rx="2" fill="currentColor"/></svg>Lgarson</a><span>Votre serveur digital sur WhatsApp · lgarson.services@gmail.com · © 2026</span></div></footer>
+
+<script>
+{
+const $=s=>document.querySelector(s);
+const C={b:$('#cB'),k:$('#cK'),s:$('#sheetC'),p:$('#panelC')},O={b:$('#oB'),k:$('#oK'),s:$('#sheetO'),p:$('#panelO')},badge=$('#badge');
+const cats=[
+{k:'Tacos',e:'🌯',fills:['Poulet','Viande hachée','Mixte','Cordon bleu'],sizes:[['M',30],['L',40],['XL',55]],sauce:1},
+{k:'Pizza',e:'🍕',fills:['Margherita','Thon','Poulet','Viande hachée'],sizes:[['Moyenne',35],['Grande',55]]},
+{k:'Panini',e:'🥪',fills:['Thon','Poulet','Viande hachée'],sizes:[['Normal',22]],sauce:1},
+{k:'Boissons',e:'🥤',fills:["Jus d'orange",'Jus avocat','Coca 33cl'],fp:{"Jus d'orange":12,'Jus avocat':20,'Coca 33cl':8}}];
+const sauces=['Algérienne','Samouraï','Biggy','Harissa','Fromagère'];
+const fills=[...new Set(cats.flatMap(c=>c.fills))];
+const off=new Set();
+const T={
+dr:{hello:'Salam',startHint:'Clicki 3la « Salam » lta7t bach tbda',greet:"Salam o mer7ba f Snack Atlas! 😊\nAna Lgarson, kanjawb 24/24.\nChno bghiti?",b1:'📋 Ndir commande',b2:'🕒 Wach m7lolin?',b3:'📍 Fin kaynin?',hours:'M7lolin kol nhar men 12:00 l 01:00 dlil 🌙',where:"Kaynin f Hay Salam, 7da l'jame3.\nLivraison 7ta l 5 km.",photo:"Hahowa l'menu dyalna 👆",catAsk:'Chno bghiti takol? Khtar 👇',catList:'Khtar',from:'mn',fillAsk:k=>k+' b chno bghitih?',gone:x=>'⚠️ Ma kaynch lyoum: '+x,allGone:'Smeh lina, had l7aja ma kaynach lyoum 😔',other:'📋 Haja khra',choose:'Khtar',sizeAsk:'Ach mn 7jem?',sauceAsk:'Ach mn sauce?',sauceList:'Khtar sauce',nosauce:'Bla sauce',noteQ:'Chi molahada? (b7al: bla khodra, bla fromage…)',noNote:'👍 Bla molahada',addNote:'✍️ Zid molahada',noteAsk:'Ktb molahada dyalek 👇',typeHint:'Démo : f WhatsApp, l\'klyan kayktebha b yeddih',notes:['bla khodra','bla fromage','ktr piquant'],added:"Tzad f l'panier ✅",more:'Zid chi haja?',add:'➕ Zid haja',done:'✅ Kemmel',mode:'Livraison wla ghadi tji tdiha?',liv:'🛵 Livraison',emp:'🏃 Ghadi ndiha',pick:'🏃 Ghadi yji ydiha',locQ:'Sift lia localisation dyalek 📍',locB:'📍 Sift localisation',now:'Daba',rev:"Hahiya l'commande dyalek:",conf:'Nakkdha?',ok:'✅ Akked',edit:'✏️ Bdel',sent:n=>"Tsiftat l'commande #"+n+" ✅\nGhir y akkedha lmoul snack o nkhbrek.",hint:"Démo : daba dir l'role dyal restaurant →",yes:(n,l)=>'Lmoul snack akked ✅\nCommande #'+n+(l?' ghadi twslek f ~30 d9i9a.':' ghadi tkon wajda f ~20 d9i9a.')+'\nChokran 🙏',no:"Smeh lina, snack ma9derch ywajjed had l'commande daba 😔",again:'🔄 3awd mn lwel',oHi:"Mer7ba! 👋 Ghadi nsift lik hna ay commande jdida dyal Snack Atlas.\n\nKtb « stock » bach tchouf o tbdel chno kayn.",oHint:'Démo : jerreb « stop viande hachée », o mn b3d dir commande dyal tacos',oNew:'🔔 Commande jdida #',oYes:"Mzyan ✅ Khbrt l'klyan.",oNo:"Safi, khbrt l'klyan.",stock:"📦 Stock dyal lyoum.\nClicki 3la produit bach t7iydou wla trj3ou.",stockBtn:"Bdel l'stock",stockH:'Produits',offS:'Ma kaynch',onS:'Kayn',tog:(f,on)=>on?'✅ '+f+" rja3 l l'menu.":'❌ '+f+" t7ayyed mn l'menu.\nL'klyan ma ghadich ychoufou.",today:'Lyoum'},
+fr:{hello:'Bonjour',startHint:'Appuyez sur « Bonjour » en bas pour commencer',greet:"Bonjour et bienvenue chez Snack Atlas ! 😊\nJe suis Lgarson, je réponds 24h/24.\nQue souhaitez-vous ?",b1:'📋 Commander',b2:'🕒 Horaires',b3:'📍 Adresse',hours:'Ouvert tous les jours de 12h00 à 01h00 🌙',where:"Hay Salam, à côté de la mosquée.\nLivraison jusqu'à 5 km.",photo:'Voici notre menu 👆',catAsk:'Que souhaitez-vous manger ? 👇',catList:'Choisir',from:'dès',fillAsk:k=>k+' : quelle garniture ?',gone:x=>"⚠️ Indisponible aujourd'hui : "+x,allGone:"Désolé, ce produit n'est plus disponible aujourd'hui 😔",other:'📋 Autre choix',choose:'Choisir',sizeAsk:'Quelle taille ?',sauceAsk:'Quelle sauce ?',sauceList:'Choisir la sauce',nosauce:'Sans sauce',noteQ:'Une remarque ? (ex : sans légumes, sans fromage…)',noNote:'👍 Aucune',addNote:'✍️ Ajouter',noteAsk:'Écrivez votre remarque 👇',typeHint:'Démo : sur WhatsApp, le client la tape librement',notes:['sans légumes','sans fromage','bien épicé'],added:'Ajouté au panier ✅',more:'Autre chose ?',add:'➕ Ajouter',done:'✅ Terminer',mode:'Livraison ou à emporter ?',liv:'🛵 Livraison',emp:'🏃 À emporter',pick:'🏃 À emporter',locQ:'Envoyez-moi votre position 📍',locB:'📍 Envoyer ma position',now:'Maintenant',rev:'Voici votre commande :',conf:'Je confirme ?',ok:'✅ Confirmer',edit:'✏️ Modifier',sent:n=>'Commande #'+n+' envoyée ✅\nLe restaurant va la confirmer, je vous préviens.',hint:'Démo : passez côté restaurant →',yes:(n,l)=>'Le restaurant a accepté ✅\nCommande #'+n+(l?' livrée dans ~30 min.':' prête dans ~20 min.')+'\nMerci 🙏',no:'Désolé, le restaurant ne peut pas préparer cette commande pour le moment 😔',again:'🔄 Recommencer',oHi:'Bienvenue ! 👋 Je vous enverrai ici chaque nouvelle commande de Snack Atlas.\n\nÉcrivez « stock » pour voir et modifier les produits disponibles.',oHint:'Démo : essayez « stop viande hachée », puis commandez des tacos côté client',oNew:'🔔 Nouvelle commande #',oYes:"C'est noté ✅ Le client est prévenu.",oNo:'Compris, le client est prévenu.',stock:'📦 Stock du jour.\nTouchez un produit pour le retirer ou le remettre.',stockBtn:'Modifier le stock',stockH:'Produits',offS:'Indisponible',onS:'Disponible',tog:(f,on)=>on?'✅ '+f+' est de retour au menu.':'❌ '+f+' retiré du menu.\nLes clients ne le verront plus.',today:"Aujourd'hui"}};
+let L=T.dr,cart={},mode='',no=1041,unseen=0,run=0;
+const el=(t,c,x)=>{const e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e};
+const now=()=>{const d=new Date();return String(d.getHours()).padStart(2,'0')+':'+String(d.getMinutes()).padStart(2,'0')};
+const total=c=>Object.values(c).reduce((s,o)=>s+o.q*o.p,0);
+const lines=c=>Object.values(c).map(o=>'• '+o.q+'× '+o.n+' · '+o.q*o.p+' DH'+(o.note?'\n   📝 '+o.note:'')).join('\n');
+const mobile=()=>innerWidth<=820;
+
+function add(c,n){c.b.append(n);c.b.scrollTop=c.b.scrollHeight}
+function msg(c,who,text,extra){const r=el('div','row '+who),m=el('div','msg');
+if(extra)m.append(extra);if(text)m.append(el('p',null,text));
+m.append(el('span','meta',now()+(who==='me'?' ✓✓':'')));r.append(m);add(c,r);return m}
+function say(c,text,o,next){o=o||{};const id=run,t=el('div','row'),ty=el('div','msg typing');ty.append(el('i'),el('i'),el('i'));t.append(ty);add(c,t);
+setTimeout(()=>{t.remove();if(id!==run&&c===C)return;const m=msg(c,'bot',text,o.extra);
+if(o.btns){const bx=el('div','btns');o.btns.forEach(([l,fn])=>{const b=el('button',null,l);b.onclick=()=>{bx.querySelectorAll('button').forEach(x=>x.disabled=true);msg(c,'me',l);fn()};bx.append(b)});m.append(bx)}
+if(o.list){const b=el('button','lbtn','☰ '+o.list.label);b.onclick=()=>openList(c,b,o.list);m.append(b)}
+c.b.scrollTop=c.b.scrollHeight;if(next)next()},750)}
+function chips(c,list){c.k.innerHTML='';list.forEach(([l,fn,kind])=>{const b=el('button','chip',l);b.onclick=()=>{c.k.innerHTML='';
+if(kind==='loc')msg(c,'me','📍 Hay Salam',el('div','loc'));else msg(c,'me',l);fn()};c.k.append(b)})}
+function openList(c,btn,list){const p=c.p;p.innerHTML='';const h=el('div','ph'),x=el('button',null,'×');x.setAttribute('aria-label','Fermer');x.onclick=()=>c.s.classList.remove('on');h.append(x,el('span',null,list.label));p.append(h);
+list.sections.forEach(sec=>{if(sec.h)p.append(el('h4',null,sec.h));sec.rows.forEach(r=>{const o=el('button','opt'),s=el('span',null,r.t);if(r.sub)s.append(el('small',null,r.sub));o.append(s,el('em'));
+o.onclick=()=>{c.s.classList.remove('on');btn.disabled=true;msg(c,'me',r.t);r.fn()};p.append(o)})});c.s.classList.add('on')}
+
+function board(){const b=el('div','board');b.append(el('h5',null,'SNACK ATLAS · MENU'));
+cats.forEach(c=>{const r=el('div');r.append(el('span',null,c.e+' '+c.k),el('span',null,c.fp?Object.values(c.fp).join(' · ')+' DH':c.sizes.map(s=>s[1]).join(' · ')+' DH'));b.append(r)});return b}
+const minP=c=>c.fp?Math.min(...Object.values(c.fp)):c.sizes[0][1];
+
+const back=()=>[[L.b1,order]];
+function greet(){say(C,L.greet,{btns:[[L.b1,order],[L.b2,()=>say(C,L.hours,{btns:back()})],[L.b3,()=>say(C,L.where,{btns:back()})]]})}
+function order(){say(C,L.photo,{extra:board()},catList)}
+function catList(){say(C,L.catAsk,{list:{label:L.catList,sections:[{h:'Menu',rows:cats.map(c=>({t:c.e+' '+c.k,sub:L.from+' '+minP(c)+' DH',fn:()=>pickCat(c)}))}]}})}
+function pickCat(c){const av=c.fills.filter(f=>!off.has(f)),gone=c.fills.filter(f=>off.has(f));
+if(!av.length){say(C,L.allGone,{btns:[[L.other,catList]]});return}
+say(C,L.fillAsk(c.k)+(gone.length?'\n'+L.gone(gone.join(', ')):''),{list:{label:L.choose,sections:[{h:c.k,rows:av.map(f=>({t:f,sub:c.fp?c.fp[f]+' DH':'',fn:()=>pickFill(c,f)}))}]}})}
+function pickFill(c,f){if(c.fp)return addItem(f,c.fp[f]);
+if(c.sizes.length>1)say(C,L.sizeAsk,{btns:c.sizes.map(([s,p])=>[s+' · '+p+' DH',()=>sauce(c,c.k+' '+f+' '+s,p)])});
+else sauce(c,c.k+' '+f,c.sizes[0][1])}
+function sauce(c,name,p){if(!c.sauce)return askNote(name,p);
+say(C,L.sauceAsk,{list:{label:L.sauceList,sections:[{h:'Sauces',rows:[...sauces,L.nosauce].map(x=>({t:x,fn:()=>askNote(name+(x===L.nosauce?'':' · '+x),p)}))}]}})}
+function askNote(name,p){say(C,L.noteQ,{btns:[[L.noNote,()=>addItem(name,p)],[L.addNote,()=>say(C,L.noteAsk,{},()=>{add(C,el('div','day',L.typeHint));chips(C,L.notes.map(n=>[n,()=>addItem(name,p,n)]))})]]})}
+function addItem(n,p,note){const k=n+'|'+(note||'');cart[k]=cart[k]||{q:0,p,n,note};cart[k].q++;
+say(C,L.added+'\n'+lines(cart)+'\nTotal : '+total(cart)+' DH\n\n'+L.more,{btns:[[L.add,catList],[L.done,askMode]]})}
+function askMode(){say(C,L.mode,{btns:[[L.liv,()=>{mode='liv';say(C,L.locQ,{},()=>chips(C,[[L.locB,review,'loc']]))}],[L.emp,()=>{mode='emp';review()}]]})}
+function draft(){const fee=mode==='liv'?10:0;return{items:JSON.parse(JSON.stringify(cart)),mode,fee,total:total(cart)+fee}}
+function recap(o){return lines(o.items)+(o.fee?'\n• Livraison · '+o.fee+' DH':'')+'\nTotal : '+o.total+' DH\n'+(o.mode==='liv'?'🛵 Livraison · 📍 Hay Salam':L.pick)+'\n⏰ '+L.now}
+function review(){say(C,L.rev+'\n\n'+recap(draft())+'\n\n'+L.conf,{btns:[[L.ok,send],[L.edit,()=>{cart={};catList()}]]})}
+function send(){const o=draft();o.no=++no;cart={};
+say(C,L.sent(o.no),{},()=>add(C,el('div','day',L.hint)));
+say(O,L.oNew+o.no+'\n\n'+recap(o)+'\n📞 06 •• •• •• 12',{btns:[['✅ Accepter',()=>decide(o,1)],['❌ Refuser',()=>decide(o,0)]]});
+unseen++;if(mobile()){badge.textContent=unseen;badge.style.display='inline-block'}}
+function decide(o,ok){say(O,ok?L.oYes:L.oNo,{},ownerChips);
+setTimeout(()=>{if(mobile())view('client');say(C,ok?L.yes(o.no,o.mode==='liv'):L.no,{},()=>chips(C,[[L.again,start]]))},900)}
+
+function toggle(f){const on=off.has(f);on?off.delete(f):off.add(f);say(O,L.tog(f,on),{},ownerChips)}
+function ownerChips(){chips(O,[['stock',stock],[(off.has('Viande hachée')?'start':'stop')+' viande hachée',()=>toggle('Viande hachée')]])}
+function stock(){say(O,L.stock,{list:{label:L.stockBtn,sections:[{h:L.stockH,rows:fills.map(f=>({t:(off.has(f)?'❌ ':'✅ ')+f,sub:off.has(f)?L.offS:L.onS,fn:()=>toggle(f)}))}]}},ownerChips)}
+
+function start(){run++;C.s.classList.remove('on');C.b.innerHTML='';cart={};mode='';add(C,el('div','day',L.today));add(C,el('div','day',L.startHint));chips(C,[[L.hello,greet]])}
+function startOwner(){O.s.classList.remove('on');O.b.innerHTML='';off.clear();add(O,el('div','day',L.today));msg(O,'bot',L.oHi);add(O,el('div','day',L.oHint));ownerChips()}
+
+function view(v){document.body.dataset.v=v;$('#tC').setAttribute('aria-pressed',v==='client');$('#tO').setAttribute('aria-pressed',v==='owner');if(v==='owner'){unseen=0;badge.style.display='none'}}
+function lang(k){L=T[k];$('#lDr').setAttribute('aria-pressed',k==='dr');$('#lFr').setAttribute('aria-pressed',k==='fr');unseen=0;badge.style.display='none';start();startOwner()}
+$('#tC').onclick=()=>view('client');$('#tO').onclick=()=>view('owner');
+$('#lDr').onclick=()=>lang('dr');$('#lFr').onclick=()=>lang('fr');
+[C,O].forEach(c=>c.s.onclick=e=>{if(e.target===c.s)c.s.classList.remove('on')});
+document.querySelectorAll('.stack td').forEach(c=>{let i=0,p=c;while(p=p.previousElementSibling)i++;c.dataset.l=c.closest('table').rows[0].cells[i].textContent});
+view('client');lang('dr');
+}
+</script>
+</body>
+</html>
